@@ -12,7 +12,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 **M.Tech CSE (Data Science)** graduate from **IIIT Lucknow**
+- 🎓 **M.Tech CSE (Data Science)**, **IIIT Lucknow**, graduated **June 2026**
 - 🔬 **Research Assistant** on an IoT-enabled urban traffic congestion project (fuzzy logic + simulation)
 - 🛠️ I build **retrieval and LLM systems** end to end: evaluation, serving, deployment
 - 🌱 Currently deepening **NLP**, **system design** and **edge-to-cloud pipelines**
