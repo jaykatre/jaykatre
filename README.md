@@ -2,8 +2,6 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1565c0,100:0d1117&height=200&section=header&text=Hi,%20I'm%20Jay%20Katre%20👋&fontSize=36&fontColor=e6edf3&fontAlignY=38&desc=M.Tech%20CSE%20.%20IIIT%20Lucknow%20|%20Research%20Assistant%20|%20Backend%20and%20ML%20Systems&descSize=14&descAlignY=58&descColor=8b949e)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&color=58A6FF&center=true&vCenter=true&width=620&lines=Backend+Engineer+%7C+FastAPI+%2F+Flask+%2F+Node.js;ML+Systems+%7C+RAG+%2F+LLM+Pipelines;Research+Assistant+%7C+IoT+Traffic+Congestion;C%2B%2B+Enthusiast+%7C+Ray+Tracing+%26+Systems)](https://git.io/typing-svg)
-
 ![](https://img.shields.io/badge/Backend_Engineer-161b22?style=flat-square&color=0d1117&labelColor=1565c0&logo=fastapi&logoColor=white)
 ![](https://img.shields.io/badge/ML_Systems-161b22?style=flat-square&color=0d1117&labelColor=2e7d32&logo=tensorflow&logoColor=white)
 ![](https://img.shields.io/badge/Researcher-161b22?style=flat-square&color=0d1117&labelColor=6a1b9a&logo=googlescholar&logoColor=white)
@@ -15,76 +13,85 @@
 ## 🧑‍💻 About Me
 
 - 🎓 Pursuing **M.Tech CSE (Data Science)** at **IIIT Lucknow**
-- 🔬 **Research Assistant** — IoT-enabled urban traffic congestion project (fuzzy-logic + simulation)
-- 📄 Co-authored paper on **city traffic congestion** & **supply chain ML** review
-- 🛠️ Building **RAG/LLM pipelines** with FAISS and production-ready **ML-backed APIs**
-- 🎨 Built a **C++ photorealistic ray tracer** from scratch (reflections, shadows, GI)
-- 🌱 Currently deepening expertise in **NLP**, **system design**, and **edge-to-cloud pipelines**
+- 🔬 **Research Assistant** on an IoT-enabled urban traffic congestion project (fuzzy logic + simulation)
+- 🛠️ I build **retrieval and LLM systems** end to end: evaluation, serving, deployment
+- 🌱 Currently deepening **NLP**, **system design** and **edge-to-cloud pipelines**
 
 ---
 
-## ⚡ Key Stats
+## 🚀 Featured Project
 
-<div align="center">
+### 🔎 [SHL Assessment Recommender](https://github.com/jaykatre/SHL-Web)
 
-| 🔬 Research Papers | 📦 Repositories | ☁️ Cloud Platforms |
-|:-:|:-:|:-:|
-| **2+** | **20+** | **3** |
+Recommends assessments for a job description: hybrid retrieval (MiniLM + FAISS, BM25, RRF), cross-encoder reranking and Gemini query understanding with citation-checked explanations.
 
-</div>
+- 📈 **nDCG@10 0.750 → 0.790**, and **+32%** on long job descriptions (60-query labelled evaluation)
+- ⚡ Removed PyTorch from production: both models on **ONNX Runtime**, same quality, install **3.5× smaller**
+- 🌐 Live **Streamlit app** and a public, rate-limited **FastAPI** service; Docker + CI with 89 tests
+
+[![Live demo](https://img.shields.io/badge/Live_demo-0F766E?style=for-the-badge&logo=streamlit&logoColor=white)](https://shl-web-ixdpdgabbsrz6abm3ua3hq.streamlit.app/)
+[![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white)](https://shl-recommender-api-l02e.onrender.com/docs)
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jaykatre/SHL-Web)
+
+---
+
+## 🧪 More Projects
+
+| Project | What it is |
+|---|---|
+| 💬 [rag-chatbot-java-springboot](https://github.com/jaykatre/rag-chatbot-java-springboot) | PDF question answering with RAG: Java 21, Spring Boot, Qdrant vector search, LLM via OpenRouter |
+| 🖼️ [AI-vs-Human-IPCV](https://github.com/jaykatre/AI-vs-Human-IPCV) | Kaggle "Detect AI vs Human Generated Images": statistical features (SNR) + XGBoost |
+| 🛡️ [ByteHound](https://github.com/jaykatre/ByteHound) | Hunts malicious bytes across concurrent tenant streams |
+| 🚗 [Parking Lot Monitoring](https://github.com/jaykatre/Computer-Vision-System-for-Parking-Lot-Monitoring) | Detects and counts empty vs occupied parking spaces with YOLOv8, in a web app |
+| 🌾 [Plant Disease Prediction](https://github.com/jaykatre/Plant-Disease-Prediction) | Plant disease classification with deep learning |
+| 🎨 [Ray Tracing](https://github.com/jaykatre/RayTracing-Photorealistic-Rendering) | Photorealistic C++ ray tracer from scratch: reflections, shadows, global illumination |
+
+---
+
+## 📄 Research
+
+- 🚦 Co-authored a paper on **IoT-enabled urban traffic congestion**
+- 📦 Co-authored a review of **machine learning in supply chains**
 
 ---
 
 ## 🛠️ Tech Stack
 
 **Languages**
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Backend & Frontend**
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+**LLM & Retrieval**
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 **ML & Data**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black)
 
+**Backend & Frontend**
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
 **Cloud & DevOps**
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 🏆 Achievements
-
-- 🔬 **Research Assistant** — Co-authored paper on IoT-enabled urban traffic congestion
-- 📄 Co-authored a **Supply Chain ML** review covering state-of-the-art applications
-- 🎨 Built a **C++ ray tracer** from scratch — photorealistic rendering with global illumination
-- 🌾 Developed **Plant Disease Prediction** system using deep learning
-- 🔗 Built **RAG pipelines** with FAISS for semantic document retrieval
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jaykatre&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=21262d&ring=58a6ff&fire=ffa500&currStreakLabel=58a6ff" height="170"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jaykatre&theme=github_dark" />
-</div>
 
 ---
 
